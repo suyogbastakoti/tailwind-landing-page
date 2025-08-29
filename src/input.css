@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+body{
+    background-image: url('../img/bg-tablet-pattern.svg');
+    background-repeat: no-repeat;
+    background-size: 800px;
+    background-position: 90% -25%;
+}
+
+#cta{
+    background-image: url('../img/bg-simplify-section-desktop.svg');
+    background-repeat: no-repeat;
+}
+
+@media(max-width:576px){
+    body{
+        background-position: 50px -50px;
+        background-size: 500px;
+    }
+
+    #cta{
+        background-image: url('../img/bg-simplify-section-mobile.svg');
+    }
+}
+
+/* Hamburger Menu */
+/* .hamburger{
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    transition: all 0.25s;
+    position: relative;
+}
+
+.hamburger-top, .hamburger-middle, .hamburger-bottom{
+    position: absolute;
+    top:0;
+    left:0;
+    width: 24px;
+    height: 2px;
+    background: #000;
+    transform: rotate(0);
+    transition: all 0.5s;
+}
+
+.hamburger-middle{
+    transform: translateY(7px);
+}
+
+.hamburger-bottom{
+    transform: translateY(14px);
+} */
+
+
+
+
+
+/* 
+
+.open{
+    transform: rotate(90deg);
+    transform: translateY(0px);
+}
+
+.open .hamburger-top{
+    transform: rotate(45deg) tanslateY(6px) tanslate(6px);
+}
+
+.open .hamburger-middle{
+    display: none;
+}
+
+
+.open .hamburger-top{
+    transform: rotate(-45deg) tanslateY(6px) tanslate(-6px);
+} */
+
+.hamburger {
+  width: 30px;
+  height: 22px;
+  position: relative;
+  cursor: pointer;
+  z-index: 51;
+}
+.hamburger span {
+  display: block;
+  position: absolute;
+  height: 4px;
+  width: 100%;
+  background: #333;
+  border-radius: 2px;
+  opacity: 1;
+  left: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+/* default positioning */
+.hamburger-top { top: 0; }
+.hamburger-middle { top: 9px; }
+.hamburger-bottom { top: 18px; }
+
+/* Open state */
+.open .hamburger-top {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.open .hamburger-middle {
+  opacity: 0;
+}
+.open .hamburger-bottom {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
